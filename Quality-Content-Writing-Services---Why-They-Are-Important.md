@@ -4,12 +4,12 @@ Before hiring any agency for improving your online presence, you must have the k
 
 Content writing is a wide area, which includes:
 
-    Content for website
-    Email campaign
-    Blogs
-    Product Description
-    Email Newsletter
-    Social Media posts and more.
+*     Content for website
+*     Email campaign
+*     Blogs
+*     Product Description
+*     Email Newsletter
+*     Social Media posts and more.
 
 High-quality content can bring you the result that you haven’t even received from a paid marketing campaign. An easy-to-read and concise content can increase the traffic on your website, and it improves your website ranking also. If your brand focuses on blog posting, you must cover topics that help your customers and answer their queries. With content writing services, you can build a relationship, increase conversion rates, and improve the lead generation process. Anyone who belongs to the digital marketing industry can understand how important these factors are.
 
@@ -21,10 +21,10 @@ Content creates the difference between a good website and the best. Professional
 
 Here are some benefits of quality content writing services:
 
-    Building brand awareness
-    Boosting search engine optimization
-    Improving the quality of your existing content
-    Strengthening your brand’s voice
-    Helping you stand out from your competitors, and more
+*     Building brand awareness
+*     Boosting search engine optimization
+*     Improving the quality of your existing content
+*     Strengthening your brand’s voice
+*     Helping you stand out from your competitors, and more
 
 If you are looking for [Content Writing Services in Australia](https://www.writtie.com/), you can connect with the Writtie – a renowned company offering content marketing strategies to businesses. Please visit their website to get more details.
